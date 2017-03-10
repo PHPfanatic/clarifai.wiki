@@ -20,21 +20,5 @@ PHPUnit is an optional installation that is recommended if you are planning on e
 ***
 
 ###**Enough with the babble lets get to it...**
-* [Full step by step documentation](http://page.com)
-* [Quick start, down and dirty](http://page.com)
-***
-
-#Quick Start - Predict 
-The library client is included into your application via `use` and is instantiated with your clarifai **clientid** and **clientsecret**, which are both obtained when your create your project at [Clarifai](https://developer.clarifai.com/pricing/)
-
-Example:
-```
-use PhpFanatic\clarifAI\ImageClient;
-$myclient = new ImageClient([clientid], [clientsecret]);
-```
-Now that we have a `$myclient` object lets send an image and have clarifai predict whats inside of it.
-```
-$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png');
-$result = $myclient->Predict();
-```
-`$result` will contain a json response with the prediction results returned by clarifai' API.
+* [Full step by step documentation](https://github.com/PHPfanatic/clarifai/wiki/Full-Guide)
+* [Quick start, down and dirty](https://github.com/PHPfanatic/clarifai/wiki/Quick-Start-Guide)
