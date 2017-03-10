@@ -210,12 +210,20 @@ $myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png', 'catid123
 ##AddConcept
 Prepare concepts for API call.  This stores the concept in $this->concept.  Calling AddConcept() multiple times will build and array of concepts to be posted.  Currently only used when making an API call to InputsUpdate().
 
-Honestly this method was a late bloom idea and will most likely change in near future releases.
+Calling this method does not update or make an API call.  It simply builds the array and prepares for it for you to call InputsUpdate().
 
 **Parameters**
 * id - (string) Image (input) id that this concept is for.
-* concepts - (array) 
+* concepts - (array) this is an array of array's. 
 
 ```
-$client->AddConcept('testid_123', array(array('id'=>'horse', 'value'=>false)));
+// Add a single concept to an input (image) with an id of catid123.
+$myclient->AddConcept('catid123', array(array('id'=>'cat', 'value'=>true)));
+
+// Add two concepts to an image with an id of catid123.
+$myclient->AddConcept('catid123', array(array('id'=>'cat', 'value'=>true), array('id'=>'dog', 'value'=>false)));
+
+// Add a concept to one image and a different concept to another image.
+$myclient->AddConcept('catid123', array(array('id'=>'cat', 'value'=>true)));
+$myclient->AddConcept('dogid456', array(array('id'=>'cat', 'value'=>false)));
 ```
