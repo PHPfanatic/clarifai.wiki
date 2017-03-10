@@ -38,7 +38,7 @@ $myclient->AddImage('http://phpfanatic.com/projects/clarifai/dog.png');
 $result = $myclient->InputsAdd();
 ```
 
-`$result` will contain a json response with the response returned by clarifai' API.
+`$result` will contain a json response with the result returned by clarifai' API.
 
 What we did by line:
 
@@ -51,3 +51,15 @@ What we did by line:
 4. Requested that clarifai api add all images we added to our project.
 
 **_Read the full documentation to learn how to add id's, concepts, metadata and crop points to your images._**
+
+***
+
+#Search
+You can use text or visual content to search across your collection of images that we just added.
+```
+$result = $myclient->Search('dog');
+```
+
+`$result` will contain a json response with the results returned by clarifai' API.
+
+**_Read the full documentation to learn how to search in great detail or by image relation._**
