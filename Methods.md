@@ -148,4 +148,17 @@ Delete an image by its ID.  You can pass in either a single id as $id={ID1} or y
 ```
 $response = $myclient->InputsDelete('catid123');
 ```
-	
+
+##InputsGet
+Return inputs that you have indexed, you may pass an ID to return a specific input.
+
+**Parameters**
+* id - (string) id of the image (input) to return.
+
+```
+// Return all images
+$response = $myclient->InputsGet();
+
+// Return a specific image
+$response = $myclient->InputsGet('catid123');
+```
