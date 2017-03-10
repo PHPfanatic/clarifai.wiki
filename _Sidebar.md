@@ -1,5 +1,4 @@
-##Method Documentation
-
+##Methods
 * [ModelAdd](http://placeholder.com)
 * [ModelUpdate](http://placeholder.com)
 * [ModelGet](http://placeholder.com)
