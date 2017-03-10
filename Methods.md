@@ -117,7 +117,7 @@ Add an image(s) to be indexed in your application.
 N/A
 
 ```
-$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png');
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png', 'catid123');
 $response = $myclient->InputsAdd();
 ```
 
@@ -127,10 +127,25 @@ $response = $myclient->InputsAdd();
 
 Update an input by adding or deleting concepts for it. The default action is to **merge** concepts to the given input id(s). To delete a concept(s), pass 'remove' as the action variable.
 
+_This may seem confusing until you read AddConcept() documentation._
+
 **Parameters**
 * action - (string) merge|remove
 
 ```
-$myclient->AddConcept('', array(array('id'=>'horse', 'value'=>false)));
+$myclient->AddConcept('catid123', array(array('id'=>'horse', 'value'=>false)));
 $response = $myclient->InputsUpdate();
 ```
+
+***
+
+##InputsDelete
+Delete an image by its ID.  You can pass in either a single id as $id={ID1} or you can submit an array of id's $id=array({ID1},{ID2},{ID3}).
+
+**Parameters**
+* id - (string) id of the image (input) to delete.
+
+```
+$response = $myclient->InputsDelete('catid123');
+```
+	
