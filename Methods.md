@@ -75,9 +75,9 @@ $response = $myclient->ModelTrain('modelid123');
 
 Predict image content based on model passed in.  As a shortcut we have added the ability to pass in the name of existing ClarifAI models which will be automatically converted to their model id's or you can pass in your own model id from a custom model that you have created.  **General** is the default model.
 
-You can retrieve a list of model id's by calling ModelGet().
+You can retrieve a list of model id's by calling [ModelGet()](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelget).
 
-Predict requires that you have added an image via AddImage() first or multiple images.
+Predict requires that you have added an image via [AddImage()](https://github.com/PHPfanatic/clarifai/wiki/Methods#addimage) first or multiple images.
 
 **Parameters**
 * model - (string) General|Adult|Weddings|Travel|Food|Color|Apparel|Celebrity|Face|[Custom_Model_ID]
