@@ -1,4 +1,4 @@
-Welcome to the PHPfanatic Clarifai library documentation.  This documentation will cover the composer installation of this library and how to use the library.  I am not rewriting Clarifai's documentation, they have a wonderful online guide to their API which I highly recommend that you [read](https://developer.clarifai.com/docs/).  This library simply implements their API via PHP in a simplistic fashion.
+Welcome to the PHPfanatic Clarifai library.  This documentation will cover the composer installation of this library and how to use the library.  I am not rewriting Clarifai's documentation, they have a wonderful online guide to their API which I highly recommend that you [read](https://developer.clarifai.com/docs/).  This library simply implements their API via PHP in a simplistic fashion.
 
 #Library Installation
 The phpfanatic/clarifai library is hosted with [Packagist](https://packagist.org/packages/phpfanatic/clarifai) and can be added to your project with composer.
