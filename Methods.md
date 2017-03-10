@@ -162,3 +162,45 @@ $response = $myclient->InputsGet();
 // Return a specific image
 $response = $myclient->InputsGet('catid123');
 ```
+
+##InputsGetStatus
+Return the status of your bulk inputs.  If you add multiple images at the same time they are queued for processing.  This method will tell you the status of that processing.
+
+**Parameters**
+* N/A
+
+```
+// Return all images
+$response = $myclient->InputsGetStatus();
+```
+
+##AddImage
+Prepare images for API call.  This stores the image and optional data in $this->image.  Calling AddImage() multiple times will build an array of images to be posted.  A maximum of 128 images per post is allowed.
+
+**Parameters**
+* image - (string) url to image or image in bytes.
+* id - (string) identifier to use with image when calling "inputs".
+* concept - (array) optional concept data
+* metadata - (array) optional metadata
+* crop - (array) optional image crop data
+
+```
+// Add image
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png');
+
+// Add image bytes
+$image_data = file_get_content('/image/cat.png');
+$myclient->AddImage($image_data);
+
+// Add image and id
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png', 'catid123');
+
+// Add image, id and concept
+$concept = array('id'=>'cat', 'value'=>true)
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png', 'catid123', $concept);
+
+// Add image, id, concept and metadata
+$meta = array('name'=>'snuffles', 'breed'=>'tabby')
+$concept = array('id'=>'cat', 'value'=>true)
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png', 'catid123', $concept, $meta);
+```
