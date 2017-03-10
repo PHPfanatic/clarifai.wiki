@@ -100,6 +100,11 @@ $response = $myclient->Predict('Color');
 $image_data = file_get_content('/image/cat.png');
 $myclient->AddImage($image_data);
 $response = $myclient->Predict('Food');
+
+// Predict multiple models
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png');
+$response1 = $myclient->Predict('Color');
+$response2 = $myclient->Predict('Apparel');
 ```
 
 ***
