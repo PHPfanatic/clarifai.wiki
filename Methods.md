@@ -29,7 +29,7 @@ Update a model with a concept you have added.
 **Parameters**
 * id - (string) id of the model you want to update
 * concept - (string) name of the concept to add/remove
-* action - (string) merge|remove merge or remove the concept, **merge **is the default
+* action - (string) merge|remove merge or remove the concept, **merge** is the default
 
 ```
 // Merge example
@@ -37,4 +37,93 @@ $response = $myclient->ModelUpdate('modelid123', 'pet')
 
 // Remove example
 $response = $myclient->ModelUpdate('modelid123', 'pet', 'remove');
+```
+
+***
+
+##ModelGet
+
+Retrieve a list of models
+
+**Parameters**
+* id - (string) model id to return
+
+```
+// Retrieve all models
+$response = $myclient->ModelGet();
+
+// Retrieve a specific model
+$response = $myclient->ModelGet('modelid123');
+```
+
+***
+
+##ModelTrain
+
+Train a model
+
+**Parameters**
+* id - (string) model id to train
+
+```
+$response = $myclient->ModelTrain('modelid123');
+```
+
+***
+
+##Predict
+
+Predict image content based on model passed in.  You can pass in the name of existing ClarifAI models which will be automatically converted to their hash strings or you can pass in your own hash string from a custom model that you have created.  **General** is the default model.
+
+Predict requires that you have added an image via AddImage() first or multiple images.
+
+**Parameters**
+* model - (string) General|Adult|Weddings|Travel|Food|Color|Apparel|Celebrity|Face|[Custom_Model_ID]
+
+```
+// Default predict on single image url.
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png');
+$response = $myclient->Predict();
+
+// Default predict on multiple images.
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png');
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/dog.jpg');
+$response = $myclient->Predict();
+
+// Color Predict on single image url.
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png');
+$response = $myclient->Predict('Color');
+
+// Food Predict on single image data.
+$image_data = file_get_content('/image/cat.png');
+$myclient->AddImage($image_data);
+$response = $myclient->Predict('Food');
+```
+
+***
+
+##InputsAdd
+
+Add an image(s) to be indexed in your application.
+
+**Parameters**
+N/A
+
+```
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png');
+$response = $myclient->InputsAdd();
+```
+
+***
+
+##InputsUpdate
+
+Update an input by adding or deleting concepts for it. The default action is to **merge** concepts to the given input id(s). To delete a concept(s), pass 'remove' as the action variable.
+
+**Parameters**
+* action - (string) merge|remove
+
+```
+$myclient->AddConcept('', array(array('id'=>'horse', 'value'=>false)));
+$response = $myclient->InputsUpdate();
 ```
