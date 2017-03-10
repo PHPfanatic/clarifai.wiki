@@ -178,7 +178,7 @@ $response = $myclient->InputsGetStatus();
 Prepare images for API call.  This stores the image and optional data in $this->image.  Calling AddImage() multiple times will build an array of images to be posted.  A maximum of 128 images per post is allowed.
 
 **Parameters**
-* image - (string) url to image or image in bytes.
+* image - (string) url to image or image in bytes. (the library handles encoding the data for you)
 * id - (string) identifier to use with image when calling "inputs".
 * concept - (array) optional concept data
 * metadata - (array) optional metadata
