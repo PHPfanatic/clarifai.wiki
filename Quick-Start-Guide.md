@@ -24,7 +24,7 @@ What we did by line:
 
 4. Requested that clarifai api analyze the image we added and return a result.
 
-**_Read the full documentation to learn how to switch to different models, upload multiple image etc. etc._**
+**_Read the [Predict](https://github.com/PHPfanatic/clarifai/wiki/Methods#predict) documentation to learn how to switch to different models, upload multiple image etc. etc._**
 
 
 ***
