@@ -227,3 +227,31 @@ $myclient->AddConcept('catid123', array(array('id'=>'cat', 'value'=>true), array
 $myclient->AddConcept('catid123', array(array('id'=>'cat', 'value'=>true)));
 $myclient->AddConcept('dogid456', array(array('id'=>'cat', 'value'=>false)));
 ```
+
+***
+
+##Search
+Search your indexed images, you may search by concept, user concept, metadata or url. The $term variable should only be an array when searching metadata.  The 'by' variable is set to 'concept' by default and the 'exists' variable is set to true by default.
+
+**Parameters**
+* term - (mixed) term to search by.  Needs to be an array of key value pairs if you are searching by meta data.
+* by - (string) what to search on, values can be concept | user_concept | meta | url | image.
+* exists - (bool) when searching by concept / user_concept this sets if the term is true or false.
+
+```
+//Search by concept for images that are cats
+$myclient->Search('cat');
+
+//Search by concept for images that are not cats
+$myclient->Search('cat', 'concept', false);
+
+//Search by meta data where the 'breed' = 'tabby'
+$data = array('breed','tabby');
+$myclient->Search($data, 'meta');
+
+//Search for a specific image url
+$myclient->('http://phpfanatic.com/projects/clarifai/cat.png', 'url');
+
+//Search for images similar to this image
+$myclient->('http://phpfanatic.com/projects/clarifai/cat.png', 'image');
+```
