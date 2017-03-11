@@ -1,4 +1,5 @@
 ##Methods
+* [Constructor](https://github.com/PHPfanatic/clarifai/wiki/Methods#constructor)
 * [ModelAdd](https://github.com/PHPfanatic/clarifai/wiki/Methods#modeladd)
 * [ModelUpdate](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelupdate)
 * [ModelGet](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelget)
