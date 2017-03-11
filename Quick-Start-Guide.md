@@ -50,7 +50,7 @@ What we did by line:
 
 4. Requested that clarifai api add all images we added to our project.
 
-**_Read the full documentation to learn how to add id's, concepts, metadata and crop points to your images._**
+**_Read the [InputsAdd](https://github.com/PHPfanatic/clarifai/wiki/Methods#inputsadd) documentation to learn how to add id's, concepts, metadata and crop points to your images._**
 
 ***
 
@@ -62,4 +62,4 @@ $result = $myclient->Search('dog');
 
 `$result` will contain a json response with the results returned by clarifai' API.
 
-**_Read the full documentation to learn how to search in great detail or by image relation._**
+**_Read the [Search](https://github.com/PHPfanatic/clarifai/wiki/Methods#search) documentation to learn how to search in great detail or by image relation._**
