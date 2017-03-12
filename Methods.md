@@ -268,6 +268,21 @@ $myclient->('http://phpfanatic.com/projects/clarifai/cat.png', 'image');
 
 ***
 
+##Pagination
+Allows you to set what page and how many items to return when using [ModelGet](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelget) or [InputsGet](https://github.com/PHPfanatic/clarifai/wiki/Methods#inputsget).  This sets your pagination for you imageclient object.  Use [ClearPaginate](https://github.com/PHPfanatic/clarifai/wiki/Methods#clearpaginate) to reset it if needed.
+
+**Parameters**
+* page - (int) page number to display
+* count  - (int) number of items to display per page 
+
+```
+// Paginate your InputsGet call, show page 2 with 20 inputs.
+$myclient->Pagination(2, 20);
+$response = $myclient->InputsGet();
+```
+
+***
+
 ##ClearImages
 Clear the images you are actively working with that have been added via [AddImage()](https://github.com/PHPfanatic/clarifai/wiki/Methods#addimage).
 
@@ -289,4 +304,16 @@ Clear the concepts you are actively working with that have been added via [AddCo
 
 ```
 $myclient->ClearConcepts();
+```
+
+***
+
+##ClearPagination
+Clear the pagination seetings you are actively working with that have been added via [Pafginate()](https://github.com/PHPfanatic/clarifai/wiki/Methods#paginate).
+
+**Parameters**
+* N/A
+
+```
+$myclient->ClearPagination();
 ```
