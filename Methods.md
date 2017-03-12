@@ -133,11 +133,11 @@ _This may seem confusing until you read AddConcept() documentation._
 * action - (string) merge|remove
 
 ```
-//Update input merge example
+// Update input merge example
 $myclient->AddConcept('catid123', array(array('id'=>'horse', 'value'=>false)));
 $response = $myclient->InputsUpdate();
 
-//Update input remove example
+// Update input remove example
 $myclient->AddConcept('catid123', array(array('id'=>'horse', 'value'=>false)));
 $response = $myclient->InputsUpdate('remove');
 ```
@@ -151,7 +151,12 @@ Delete an image by its ID.  You can pass in either a single id as $id={ID1} or y
 * id - (mixed) id of the image (input) to delete or an array of id's toe delete.
 
 ```
+// Remove single input
 $response = $myclient->InputsDelete('catid123');
+
+// Remove multiple inputs
+$input_array('imageid1','imageid2','imageid3');
+$response = $myclient->InputsDelete($input_array);
 ```
 
 ##InputsGet
@@ -244,19 +249,44 @@ Search your indexed images, you may search by concept, user concept, metadata or
 * exists - (bool) when searching by concept / user_concept this sets if the term is true or false.
 
 ```
-//Search by concept for images that are cats
+// Search by concept for images that are cats
 $myclient->Search('cat');
 
-//Search by concept for images that are not cats
+// Search by concept for images that are not cats
 $myclient->Search('cat', 'concept', false);
 
-//Search by meta data where the 'breed' = 'tabby'
+// Search by meta data where the 'breed' = 'tabby'
 $data = array('breed','tabby');
 $myclient->Search($data, 'meta');
 
-//Search for a specific image url
+// Search for a specific image url
 $myclient->('http://phpfanatic.com/projects/clarifai/cat.png', 'url');
 
-//Search for images similar to this image
+// Search for images similar to this image
 $myclient->('http://phpfanatic.com/projects/clarifai/cat.png', 'image');
+```
+
+***
+
+##ClearImages
+Clear the images you are actively working with that have been added via [AddImage()](https://github.com/PHPfanatic/clarifai/wiki/Methods#addimage).
+
+**Parameters**
+* N/A
+
+```
+$myclient->ClearImages();
+```
+
+***
+
+
+##ClearConcepts
+Clear the concepts you are actively working with that have been added via [AddConcepts()](https://github.com/PHPfanatic/clarifai/wiki/Methods#addconcepts).
+
+**Parameters**
+* N/A
+
+```
+$myclient->ClearConcepts();
 ```
