@@ -148,7 +148,7 @@ $response = $myclient->InputsUpdate('remove');
 Delete an image by its ID.  You can pass in either a single id as $id={ID1} or you can submit an array of id's $id=array({ID1},{ID2},{ID3}).
 
 **Parameters**
-* id - (string) id of the image (input) to delete.
+* id - (mixed) id of the image (input) to delete or an array of id's toe delete.
 
 ```
 $response = $myclient->InputsDelete('catid123');
