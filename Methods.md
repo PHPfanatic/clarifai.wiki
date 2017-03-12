@@ -283,6 +283,38 @@ $response = $myclient->InputsGet();
 
 ***
 
+##PageForward
+Once you have set [Pagination()](https://github.com/PHPfanatic/clarifai/wiki/Methods#pagination), you can use the method to move forward "x" number of pages.  Default is 1 page.
+
+**Parameters**
+* page - (int) number of pages to move forward.
+
+```
+// Move forward one page
+$myclient->PageForward();
+
+// Move forward three pages
+$myclient->PageForward(3);
+```
+
+***
+
+##PageBack
+Once you have set [Pagination()](https://github.com/PHPfanatic/clarifai/wiki/Methods#pagination), you can use the method to move back "x" number of pages.  Default is 1 page.
+
+**Parameters**
+* page - (int) number of pages to move back.
+
+```
+// Move back one page
+$myclient->PageBack();
+
+// Move back three pages
+$myclient->PageBack(3);
+```
+
+***
+
 ##ClearImages
 Clear the images you are actively working with that have been added via [AddImage()](https://github.com/PHPfanatic/clarifai/wiki/Methods#addimage).
 
