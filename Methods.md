@@ -133,8 +133,13 @@ _This may seem confusing until you read AddConcept() documentation._
 * action - (string) merge|remove
 
 ```
+//Update input merge example
 $myclient->AddConcept('catid123', array(array('id'=>'horse', 'value'=>false)));
 $response = $myclient->InputsUpdate();
+
+//Update input remove example
+$myclient->AddConcept('catid123', array(array('id'=>'horse', 'value'=>false)));
+$response = $myclient->InputsUpdate('remove');
 ```
 
 ***
