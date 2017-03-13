@@ -1,4 +1,4 @@
-# Scenario Guide
+# Scenario
 In trying to determine the best layout for a full guide I decided to go with common scenarios that outline some basic and some detailed abilities of the API and library.  The full guide assumes that you have already added the PHPfanatic/clarifai library to your project.
 
 ## Scenario 1
@@ -20,17 +20,19 @@ $result = $client->InputsAdd();
 
 ### Description By Line:
 
-1. Create our ImageClient object by instantiating the library class with your client_id and your client_secret.
+1. Include the ImageClient library.
 
-2. Set a variable with an image we want to use in our Clarifai application.
+2. Create our ImageClient object by instantiating the library class with your client_id and your client_secret.
 
-3. Set a second image we want to use in our Clarifai application.
+3. Set a variable with an image we want to use in our Clarifai application.
 
-4. AddImage() builds an array of image(s) and optional data that we want to send to the Clarifai API.  In this scenario we are adding the first image, assigning it an **ID** of _animal1_, creating a **concept** of _dog_ with a value of _true_, and adding two pieces of metadata **name** and **breed**.
+4. Set a second image we want to use in our Clarifai application.
 
-5.  We call AddImage() again which will add a second image to our data array that we are going to send to the Clarifai API.  This time adding the second image, assigning it an **ID** of _animal2_, creating a **concept** of _cat_ with a value of _true_, and adding two pieces of metadta **name** and **breed**.
+5. AddImage() builds an array of image(s) and optional data that we want to send to the Clarifai API.  In this scenario we are adding the first image, assigning it an **ID** of _animal1_, creating a **concept** of _dog_ with a value of _true_, and adding two pieces of metadata **name** and **breed**.
 
-6.  InputsAdd() takes the information we have added via AddImage() and builds an API call to Clarifai adding the two images and their data to our application. 
+6.  We call AddImage() again which will add a second image to our data array that we are going to send to the Clarifai API.  This time adding the second image, assigning it an **ID** of _animal2_, creating a **concept** of _cat_ with a value of _true_, and adding two pieces of metadta **name** and **breed**.
+
+7.  InputsAdd() takes the information we have added via AddImage() and builds an API call to Clarifai adding the two images and their data to our application. 
 
 
 
