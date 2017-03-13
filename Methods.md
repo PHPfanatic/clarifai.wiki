@@ -28,15 +28,18 @@ Update a model with a concept you have added.
 
 **Parameters**
 * id - (string) id of the model you want to update
-* concept - (string) name of the concept to add/remove
+* concept - (array) name of the concept(s) to add/remove
 * action - (string) merge|remove merge or remove the concept, **merge** is the default
 
 ```
-// Merge example
-$response = $myclient->ModelUpdate('modelid123', 'pet')
+// Merge single concept
+$response = $myclient->ModelUpdate('modelid123', array(array('id'=>'dog')))
+
+// Merge multiple concepts
+$response = $myclient->ModelUpdate('modelid123', array(array('id'=>'dog'),array('id'=>'cat')));
 
 // Remove example
-$response = $myclient->ModelUpdate('modelid123', 'pet', 'remove');
+$response = $myclient->ModelUpdate('modelid123', array(array('id'=>'dog')), 'remove');
 ```
 
 ***
