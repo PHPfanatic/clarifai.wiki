@@ -117,7 +117,7 @@ $response2 = $myclient->Predict('Apparel');
 Add an image(s) to be indexed in your application.
 
 **Parameters**
-N/A
+* N/A
 
 ```
 $myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png', 'catid123');
