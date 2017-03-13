@@ -20,5 +20,5 @@ PHPUnit is an optional installation that is recommended if you are planning on e
 ***
 
 ###**Enough with the babble lets get to it...**
-* [Full step by step documentation](https://github.com/PHPfanatic/clarifai/wiki/Full-Guide)
 * [Quick start, down and dirty](https://github.com/PHPfanatic/clarifai/wiki/Quick-Start-Guide)
+* [Full step by step documentation](https://github.com/PHPfanatic/clarifai/wiki/Full-Guide)
