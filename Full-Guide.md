@@ -55,7 +55,7 @@ $result = $client->InputsUpdate();
 
 3. AddConcept() builds an array of concept(s) to update our inputs (images) with.  In this line we specify that we want to update input (image) **ID** _animal1_ with two concepts **horse** with a value of _false_ and **cat** with a value of _false_.  The second argument of Addconcept() is an array of arrays.
 
-4. We can update multiple inputs (images) at the same time.  This line adds a second element to the concept array.  Here we are updating the input (image) **ID** _animal2_ with the concepts **horse** and **cat** as we did with the last line.
+4. We can update multiple inputs (images) at the same time.  This line adds a second element to the concept array.  Here we are updating the input (image) **ID** _animal2_ with the concepts **horse** and **dog** as we did with the last line.
 
 5. We call InputsUpdate which requests that the Clarifai API process the two concepts that we just added. 
 
