@@ -252,11 +252,11 @@ Search your indexed images, you may search by concept, user concept, metadata or
 * exists - (bool) when searching by concept / user_concept this sets if the term is true or false.
 
 ```
-// Search by concept for images that are cats
-$myclient->Search('cat');
+// Search by user concept for images that are cats
+$myclient->Search('cat', 'user_concept');
 
-// Search by concept for images that are not cats
-$myclient->Search('cat', 'concept', false);
+// Search by user concept for images that are not cats
+$myclient->Search('cat', 'user_concept', false);
 
 // Search by meta data where the 'breed' = 'tabby'
 $data = array('breed','tabby');
