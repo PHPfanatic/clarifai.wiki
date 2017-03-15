@@ -1,4 +1,4 @@
-##Constructor
+## Constructor
 
 Instantiate your image client object.
 
@@ -10,7 +10,7 @@ Instantiate your image client object.
 $myclient = new ImageClient([clientid], [clientsecret]);
 ```
 
-##ModelAdd
+## ModelAdd
 
 Add a custom model to your application.
 
@@ -22,7 +22,7 @@ Add a custom model to your application.
 $response = $myclient->ModelAdd('model_name', 'modelid123');
 ```
 
-##ModelUpdate
+## ModelUpdate
 
 Update a model with a concept you have added.
 
@@ -44,7 +44,7 @@ $response = $myclient->ModelUpdate('modelid123', array(array('id'=>'dog')), 'rem
 
 ***
 
-##ModelGet
+## ModelGet
 
 Retrieve a list of models
 
@@ -61,7 +61,7 @@ $response = $myclient->ModelGet('modelid123');
 
 ***
 
-##ModelTrain
+## ModelTrain
 
 Train a model
 
@@ -74,7 +74,7 @@ $response = $myclient->ModelTrain('modelid123');
 
 ***
 
-##Predict
+## Predict
 
 Predict image content based on model passed in.  As a shortcut we have added the ability to pass in the name of existing ClarifAI models which will be automatically converted to their model id's or you can pass in your own model id from a custom model that you have created.  **General** is the default model.
 
@@ -112,7 +112,7 @@ $response2 = $myclient->Predict('Apparel');
 
 ***
 
-##InputsAdd
+## InputsAdd
 
 Add an image(s) to be indexed in your application.
 
@@ -126,7 +126,7 @@ $response = $myclient->InputsAdd();
 
 ***
 
-##InputsUpdate
+## InputsUpdate
 
 Update an input by adding or deleting concepts for it. The default action is to **merge** concepts to the given input id(s). To delete a concept(s), pass 'remove' as the action variable.
 
@@ -147,7 +147,7 @@ $response = $myclient->InputsUpdate('remove');
 
 ***
 
-##InputsDelete
+## InputsDelete
 Delete an image by its ID.  You can pass in either a single id as $id={ID1} or you can submit an array of id's $id=array({ID1},{ID2},{ID3}).
 
 **Parameters**
@@ -162,7 +162,7 @@ $input_array('imageid1','imageid2','imageid3');
 $response = $myclient->InputsDelete($input_array);
 ```
 
-##InputsGet
+## InputsGet
 Return inputs that you have indexed, you may pass an ID to return a specific input.
 
 **Parameters**
@@ -176,7 +176,7 @@ $response = $myclient->InputsGet();
 $response = $myclient->InputsGet('catid123');
 ```
 
-##InputsGetStatus
+## InputsGetStatus
 Return the status of your bulk inputs.  If you add multiple images at the same time they are queued for processing.  This method will tell you the status of that processing.
 
 **Parameters**
@@ -187,7 +187,7 @@ Return the status of your bulk inputs.  If you add multiple images at the same t
 $response = $myclient->InputsGetStatus();
 ```
 
-##AddImage
+## AddImage
 Prepare images for API call.  This stores the image and optional data in $this->image.  Calling AddImage() multiple times will build an array of images to be posted.  A maximum of 128 images per post is allowed.
 
 **Parameters**
@@ -220,7 +220,7 @@ $myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png', 'catid123
 
 ***
 
-##AddConcept
+## AddConcept
 Prepare concepts for API call.  This stores the concept in $this->concept.  Calling AddConcept() multiple times will build and array of concepts to be posted.  Currently only used when making an API call to InputsUpdate().
 
 Calling this method does not update or make an API call.  It simply builds the array and prepares for it for you to call InputsUpdate().
@@ -243,7 +243,7 @@ $myclient->AddConcept('dogid456', array(array('id'=>'cat', 'value'=>false)));
 
 ***
 
-##Search
+## Search
 Search your indexed images, you may search by concept, user concept, metadata or url. The $term variable should only be an array when searching metadata.  The 'by' variable is set to 'concept' by default and the 'exists' variable is set to true by default.
 
 **Parameters**
@@ -271,7 +271,7 @@ $myclient->('http://phpfanatic.com/projects/clarifai/cat.png', 'image');
 
 ***
 
-##Pagination
+## Pagination
 Allows you to set what page and how many items to return when using [ModelGet()](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelget) or [InputsGet()](https://github.com/PHPfanatic/clarifai/wiki/Methods#inputsget).  This sets pagination for your imageclient object.  Use [ClearPaginate()](https://github.com/PHPfanatic/clarifai/wiki/Methods#clearpaginate) to reset it if needed.
 
 **Parameters**
@@ -286,7 +286,7 @@ $response = $myclient->InputsGet();
 
 ***
 
-##PageForward
+## PageForward
 Once you have set [Pagination()](https://github.com/PHPfanatic/clarifai/wiki/Methods#pagination), you can use the method to move forward "x" number of pages.  Default is 1 page.
 
 **Parameters**
@@ -302,7 +302,7 @@ $myclient->PageForward(3);
 
 ***
 
-##PageBack
+## PageBack
 Once you have set [Pagination()](https://github.com/PHPfanatic/clarifai/wiki/Methods#pagination), you can use the method to move back "x" number of pages.  Default is 1 page.
 
 **Parameters**
@@ -318,7 +318,7 @@ $myclient->PageBack(3);
 
 ***
 
-##ClearImages
+## ClearImages
 Clear the images you are actively working with that have been added via [AddImage()](https://github.com/PHPfanatic/clarifai/wiki/Methods#addimage).
 
 **Parameters**
@@ -331,7 +331,7 @@ $myclient->ClearImages();
 ***
 
 
-##ClearConcepts
+## ClearConcepts
 Clear the concepts you are actively working with that have been added via [AddConcepts()](https://github.com/PHPfanatic/clarifai/wiki/Methods#addconcepts).
 
 **Parameters**
@@ -343,7 +343,7 @@ $myclient->ClearConcepts();
 
 ***
 
-##ClearPagination
+## ClearPagination
 Clear the pagination seetings you are actively working with that have been added via [Pafginate()](https://github.com/PHPfanatic/clarifai/wiki/Methods#paginate).
 
 **Parameters**
