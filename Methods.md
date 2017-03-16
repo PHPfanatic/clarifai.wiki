@@ -288,6 +288,19 @@ $myclient->SetLanguage('zh');
 $result = $myclient->Search('狗');
 ```
 
+**
+
+## ShowLanguage
+Will return you the current language you last set for this object.
+
+**Parameters*
+* N/A
+
+```
+$myclient->SetLanguage('zh');
+$result = $myclient->ShowLangugage();
+```
+
 ***
 
 ## Pagination
