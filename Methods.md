@@ -298,7 +298,7 @@ Will return you the current language you last set for this object.
 
 ```
 $myclient->SetLanguage('zh');
-$result = $myclient->ShowLangugage();
+$result = $myclient->ShowLanguage();
 ```
 
 ***
