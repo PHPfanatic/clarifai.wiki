@@ -293,7 +293,7 @@ $result = $myclient->Search('狗');
 ## ShowLanguage
 Will return you the current language you last set for this object.
 
-**Parameters*
+**Parameters**
 * N/A
 
 ```
