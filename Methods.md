@@ -271,6 +271,25 @@ $myclient->('http://phpfanatic.com/projects/clarifai/cat.png', 'image');
 
 ***
 
+## SetLanguage
+Allows you to change the language support of your [Predict()](https://github.com/PHPfanatic/clarifai/wiki/Methods#predict) and [Search()](https://github.com/PHPfanatic/clarifai/wiki/Methods#search) requests.  Allowed options are: ar,bn,da,de,en,es,fi,fr,hi,hu,it,ja,ko,nl,no,pa,pl,pt,ru,sv,tr,zh,zh-TW
+
+**Parameters**
+* language - (string) language code to change to.  
+
+```
+//Predict the image with the results in spanish.
+$myclient->SetLanguage('es');
+$myclient->AddImage('http://phpfanatic.com/projects/clarifai/dog.jpg');
+$result = $myclient->Predict();
+
+//Search for an image in Chinese (狗 = dog)
+$myclient->SetLanguage('zh');
+$result = $myclient->Search('狗');
+```
+
+***
+
 ## Pagination
 Allows you to set what page and how many items to return when using [ModelGet()](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelget) or [InputsGet()](https://github.com/PHPfanatic/clarifai/wiki/Methods#inputsget).  This sets pagination for your imageclient object.  Use [ClearPaginate()](https://github.com/PHPfanatic/clarifai/wiki/Methods#clearpaginate) to reset it if needed.
 
