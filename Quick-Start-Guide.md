@@ -2,7 +2,7 @@ Welcome to the quick start guide, you are here because you have no patients.  I'
 
 First, the library client is included into your application via `use` and is instantiated with your clarifai **clientid** and **clientsecret**, which are both obtained when your create your project at [Clarifai](https://developer.clarifai.com/pricing/)
 
-#Predict
+# Predict
 Predict analyzes your images and tells you what's inside of them.
 
 ```
@@ -29,7 +29,7 @@ What we did by line:
 
 ***
 
-#Inputs
+# Inputs
 You start by adding images (inputs) to an app. These get automatically tagged with the 'general' model.
 ```
 $myclient->ClearImages();
@@ -54,7 +54,7 @@ What we did by line:
 
 ***
 
-#Search
+# Search
 You can use text or visual content to search across your collection of images that we just added.
 ```
 $result = $myclient->Search('dog');
