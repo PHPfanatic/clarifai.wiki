@@ -272,7 +272,7 @@ $myclient->('http://phpfanatic.com/projects/clarifai/cat.png', 'image');
 ***
 
 ## SetLanguage
-Allows you to change the language support of your [Predict()](https://github.com/PHPfanatic/clarifai/wiki/Methods#predict) and [Search()](https://github.com/PHPfanatic/clarifai/wiki/Methods#search) requests.  Allowed options are: ar,bn,da,de,en,es,fi,fr,hi,hu,it,ja,ko,nl,no,pa,pl,pt,ru,sv,tr,zh,zh-TW
+Allows you to change the language support of your [Predict()](https://github.com/PHPfanatic/clarifai/wiki/Methods#predict) and [Search()](https://github.com/PHPfanatic/clarifai/wiki/Methods#search) requests.  When using [Predict()](https://github.com/PHPfanatic/clarifai/wiki/Methods#predict) **NOTE** that you can only use language support for the 'General' model.  This is a Clarifai limitation at this time.  Allowed options are: ar,bn,da,de,en,es,fi,fr,hi,hu,it,ja,ko,nl,no,pa,pl,pt,ru,sv,tr,zh,zh-TW
 
 **Parameters**
 * language - (string) language code to change to.  
