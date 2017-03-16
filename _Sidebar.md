@@ -11,6 +11,8 @@
 * [AddConcept](https://github.com/PHPfanatic/clarifai/wiki/Methods#addconcept)
 * [AddImage](https://github.com/PHPfanatic/clarifai/wiki/Methods#addimage)
 * [ShowImage](https://github.com/PHPfanatic/clarifai/wiki/Methods#showimage)
+* [SetLanguage](https://github.com/PHPfanatic/clarifai/wiki/Methods#setlanguage)
+* [ShowLanguage](https://github.com/PHPfanatic/clarifai/wiki/Methods#showlanguage)
 * [ModelGet](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelget)
 * [Paginate](https://github.com/PHPfanatic/clarifai/wiki/Methods#paginate)
 * [PageForward](https://github.com/PHPfanatic/clarifai/wiki/Methods#pageforward)
