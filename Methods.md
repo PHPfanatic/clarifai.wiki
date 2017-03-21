@@ -65,7 +65,7 @@ $response = $myclient->ModelGet('modelid123', 'a81acc3956c05165a194120de44445c2'
 
 ***
 
-##ModelDelete
+## ModelDelete
 
 Delete all models, delete specific model or delete a specific version of a model. As of 3/20/2017 'delete_all' must be passed when an ID is not specified.  This is not reflected in the ClarifAI documentation however it is needed.
 
