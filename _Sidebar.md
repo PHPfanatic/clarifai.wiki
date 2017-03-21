@@ -3,6 +3,7 @@
 * [ModelAdd](https://github.com/PHPfanatic/clarifai/wiki/Methods#modeladd)
 * [ModelUpdate](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelupdate)
 * [ModelGet](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelget)
+* [ModelDelete](https://github.com/PHPfanatic/clarifai/wiki/Methods#modeldelete)
 * [ModelTrain](https://github.com/PHPfanatic/clarifai/wiki/Methods#modeltrain)
 * [InputsAdd](https://github.com/PHPfanatic/clarifai/wiki/Methods#inputsadd)
 * [InputsDelete](https://github.com/PHPfanatic/clarifai/wiki/Methods#inputsdelete)
