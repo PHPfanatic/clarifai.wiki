@@ -46,10 +46,11 @@ $response = $myclient->ModelUpdate('modelid123', array(array('id'=>'dog')), 'rem
 
 ## ModelGet
 
-Retrieve a list of models
+Retrieve a list of all models, specific model by id or specific version of a model id.
 
 **Parameters**
 * id - (string) model id to return
+* version - (string) model version id to return
 
 ```
 // Retrieve all models
@@ -57,6 +58,9 @@ $response = $myclient->ModelGet();
 
 // Retrieve a specific model
 $response = $myclient->ModelGet('modelid123');
+
+// Retrieve a specific version of a model
+$response = $myclient->ModelGet('modelid123', 'a81acc3956c05165a194120de44445c2');
 ```
 
 ***
