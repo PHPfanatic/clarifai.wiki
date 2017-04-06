@@ -328,7 +328,7 @@ $result = $myclient->ShowLanguage();
 
 ***
 
-## Pagination
+## Paginate
 Allows you to set what page and how many items to return when using [ModelGet()](https://github.com/PHPfanatic/clarifai/wiki/Methods#modelget) or [InputsGet()](https://github.com/PHPfanatic/clarifai/wiki/Methods#inputsget).  This sets pagination for your imageclient object.  Use [ClearPaginate()](https://github.com/PHPfanatic/clarifai/wiki/Methods#clearpaginate) to reset it if needed.
 
 **Parameters**
