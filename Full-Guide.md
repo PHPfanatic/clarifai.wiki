@@ -59,4 +59,26 @@ $result = $client->InputsUpdate();
 
 5. We call InputsUpdate which requests that the Clarifai API process the two concepts that we just added. 
 
+## Scenario 3
+Predict on specific coordinates of a specified image.
+
+```
+use PhpFanatic\clarifAI\ImageClient;
+
+$client = new ImageClient('[client_id]', '[client_secret]');
+
+$client->AddImage('http://phpfanatic.com/projects/clarifai/dog.jpg', '', array(), array(), array(0.2,0.3,0.6,0.5));
+$result = $client->Predict();
+```
+
+### Description By Line:
+
+1. Include the ImageClient library.
+
+2. Create our ImageClient object by instantiating the library class with your client_id and your client_secret.
+
+3. AddImage() builds an array of image(s) and optional data that we want to send to the Clarifai API.  In this scenario we are adding an image, assigning it an **ID** of blank, the concept array and the metadata array are not required for predict to work, so we add empty arrays for them.  The final variable is an array of coordinates that we want our predict to run against.
+
+4. Predict() based on the variables we passed in through AddImage(), we make a request to the ClarifAI API to return a prediction about this image.
+
 I can't type fast enough... more coming soon....
