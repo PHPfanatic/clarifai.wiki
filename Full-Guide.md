@@ -6,7 +6,7 @@ Adding multiple images to our Clarifai application with concepts and metadata in
 ```
 use PhpFanatic\clarifAI\ImageClient;
 
-$client = new ImageClient('[client_id]', '[client_secret]');
+$client = new ImageClient('[api_key]');
 
 $myimage1 = 'http://phpfanatic.com/projects/clarifai/dog.jpg';
 $myimage2 = 'http://phpfanatic.com/projects/clarifai/cat.png';
@@ -39,7 +39,7 @@ Now that we have added two images to our application, we are going to update the
 ```
 use PhpFanatic\clarifAI\ImageClient;
 
-$client = new ImageClient('[client_id]', '[client_secret]');
+$client = new ImageClient('[api_key]');
 
 $client->AddConcept('animal1', array(array('id'=>'horse', 'value'=>false),array('id'=>'cat', 'value'=>false)));
 $client->AddConcept('animal2', array(array('id'=>'horse', 'value'=>false),array('id'=>'dog', 'value'=>false)));
@@ -65,7 +65,7 @@ Predict on specific coordinates of a specified image.
 ```
 use PhpFanatic\clarifAI\ImageClient;
 
-$client = new ImageClient('[client_id]', '[client_secret]');
+$client = new ImageClient('[api_key]');
 
 $client->AddImage('http://phpfanatic.com/projects/clarifai/dog.jpg', '', array(), array(), array(0.2,0.3,0.6,0.5));
 $result = $client->Predict();
