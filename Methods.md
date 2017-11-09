@@ -400,7 +400,7 @@ $myclient->ClearConcepts();
 ***
 
 ## ClearPagination
-Clear the pagination seetings you are actively working with that have been added via [Pafginate()](https://github.com/PHPfanatic/clarifai/wiki/Methods#paginate).
+Clear the pagination seetings you are actively working with that have been added via [Paginate()](https://github.com/PHPfanatic/clarifai/wiki/Methods#paginate).
 
 **Parameters**
 * N/A
