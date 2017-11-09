@@ -3,11 +3,10 @@
 Instantiate your image client object.
 
 **Parameters**
-* clientid - (string) client id supplied by clarifai
-* clientsecret - (string) client secret supplied by clarifai
+* apikey - (string) api key generated at clarifai
 
 ```
-$myclient = new ImageClient([clientid], [clientsecret]);
+$myclient = new ImageClient([apikey]);
 ```
 
 ## ModelAdd
