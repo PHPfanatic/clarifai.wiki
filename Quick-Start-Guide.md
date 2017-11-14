@@ -1,6 +1,6 @@
 Welcome to the quick start guide, you are here because you have no patients.  I'm kidding, you are probably hyper intelligent and do not need a walk-through as you will learn what you need by looking at the code.  So lets get to it.
 
-First, the library client is included into your application via `use` and is instantiated with your clarifai **clientid** and **clientsecret**, which are both obtained when your create your project at [Clarifai](https://developer.clarifai.com/pricing/)
+First, the library client is included into your application via `use` and is instantiated with your clarifai **apikey** which is obtained when your create your project at [Clarifai](https://developer.clarifai.com/pricing/)
 
 # Predict
 Predict analyzes your images and tells you what's inside of them.
@@ -8,7 +8,7 @@ Predict analyzes your images and tells you what's inside of them.
 ```
 use PhpFanatic\clarifAI\ImageClient;
 
-$myclient = new ImageClient([clientid], [clientsecret]);
+$myclient = new ImageClient([apikey]);
 $myclient->AddImage('http://phpfanatic.com/projects/clarifai/cat.png');
 $result = $myclient->Predict();
 ```
